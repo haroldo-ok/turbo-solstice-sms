@@ -1,0 +1,36 @@
+symbols build/game.noi
+run 110
+poke sv+9 3 w1
+poke sv+10 2 w1
+poke sv+81 185
+tap 1
+run 90
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap 1
+run 90
+tap down
+run 12
+tap down
+run 12
+tap down
+run 12
+tap 1
+run 90
+reset
+run 110
+expect sv+9 == 3 w1
+expect sv+10 == 2 w1
+expect sv+81 == 185

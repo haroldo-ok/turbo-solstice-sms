@@ -1,0 +1,55 @@
+symbols build/game.noi
+run 110
+tap 1
+run 90
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap 1
+run 90
+poke crs+0 0 w1
+poke crs+1 2 w1
+poke crs+2 4 w1
+poke crs+3 4 w1
+poke crs+4 4 w1
+poke crs+5 5 w1
+poke crs+6 3 w1
+poke crs+7 7 w1
+poke crs+8 1 w1
+poke crs+9 1 w1
+poke crs+10 1 w1
+poke crs+11 88 w1
+poke crs+12 1 w1
+tap up
+run 8
+tap up
+run 8
+tap up
+run 8
+tap up
+run 8
+tap 1
+run 70
+tap 1
+run 70
+waituntil gst == 1 900 w1
+poke opt_man 1 w1
+hold 1
+run 260
+expect gear == 1 w1
+expect spd <= 96
+hold none
+run 8
+hold 1+up
+run 12
+hold 1
+run 90
+expect gear == 2 w1
+expect spd > 100

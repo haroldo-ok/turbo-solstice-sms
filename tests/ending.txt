@@ -1,0 +1,91 @@
+symbols build/game.noi
+run 110
+tap 1
+run 90
+poke sv+9 1 w1
+poke sv+10 1 w1
+poke sv+11 1 w1
+poke sv+12 1 w1
+poke sv+13 1 w1
+poke sv+14 1 w1
+poke sv+15 1 w1
+poke sv+198 255 w1
+print sv+198 w1
+tap 1
+run 110
+screenshot shots/v7/1.ppm
+tap 1
+run 80
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 1 w1
+run 330
+tap 1
+run 90
+screenshot shots/v7/2.ppm
+tap 1
+run 90
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 1 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 1 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 1 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+tap 1
+run 90
+screenshot shots/v7/3.ppm
+tap 1
+run 100
+screenshot shots/v7/4.ppm
+run 420
+screenshot shots/v7/5.ppm
+run 700
+screenshot shots/v7/6.ppm

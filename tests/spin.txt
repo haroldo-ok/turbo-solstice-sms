@@ -1,0 +1,112 @@
+symbols build/game.noi
+run 110
+tap 1
+run 90
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap down
+run 8
+tap 1
+run 90
+poke crs+0 0 w1
+poke crs+1 0 w1
+poke crs+2 5 w1
+poke crs+3 3 w1
+poke crs+4 3 w1
+poke crs+5 2 w1
+poke crs+6 2 w1
+poke crs+7 7 w1
+poke crs+8 0 w1
+poke crs+9 2 w1
+poke crs+10 1 w1
+poke crs+11 122 w1
+poke crs+12 3 w1
+tap up
+run 8
+tap up
+run 8
+tap up
+run 8
+tap up
+run 8
+tap 1
+run 70
+tap 1
+run 70
+waituntil gst == 1 900 w1
+hold 1
+poke px 0
+waituntil ppos > 3000 1500
+poke titem+1 0 w1
+poke titem+2 0 w1
+poke titem+3 0 w1
+poke titem+4 0 w1
+poke titem+5 0 w1
+poke titem+6 0 w1
+poke titem+7 0 w1
+poke titem+8 0 w1
+poke titem+9 0 w1
+poke titem+10 0 w1
+poke titem+11 0 w1
+poke titem+12 0 w1
+poke titem+13 0 w1
+poke titem+14 0 w1
+poke titem+15 0 w1
+poke titem+16 0 w1
+poke titem+17 0 w1
+poke titem+18 0 w1
+poke titem+19 0 w1
+poke titem+20 0 w1
+poke titem+21 0 w1
+poke titem+22 0 w1
+poke titem+23 0 w1
+poke titem+24 0 w1
+poke titem+25 0 w1
+poke titem+26 0 w1
+poke titem+27 0 w1
+poke titem+28 0 w1
+poke titem+29 0 w1
+poke titem+30 0 w1
+poke titem+31 0 w1
+poke titem+32 0 w1
+poke titem+33 0 w1
+poke titem+34 0 w1
+poke titem+35 0 w1
+poke titem+36 0 w1
+poke titem+37 0 w1
+poke titem+38 0 w1
+poke titem+39 0 w1
+poke orel+0 20000
+poke orel+2 20000
+poke orel+4 20000
+poke orel+6 20000
+poke orel+8 20000
+poke orel+10 20000
+poke orel+12 20000
+poke orel+14 20000
+poke orel+16 20000
+poke orel+18 20000
+poke orel+20 20000
+poke orel+22 20000
+poke orel+24 20000
+poke orel+26 20000
+poke orel+28 20000
+poke orel+30 20000
+poke orel+32 20000
+poke orel+34 20000
+poke orel+36 20000
+poke titem+9 28 w1
+poke stg+16 0 w1
+waituntil ppos > 4400 400
+poke px 0
+poke pspd16 4700
+waituntil pspin > 0 200 w1
+expect pcrash == 1 w1
+waituntil pspin == 0 200 w1
+expectpace 0

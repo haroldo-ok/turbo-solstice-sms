@@ -1,0 +1,117 @@
+symbols build/game.noi
+run 110
+tap 1
+run 90
+screenshot shots/v4/00.ppm
+tap 1
+run 100
+screenshot shots/v4/01.ppm
+tap 1
+run 70
+screenshot shots/v4/02.ppm
+tap 1
+run 90
+screenshot shots/v4/03.ppm
+tap 1
+run 100
+screenshot shots/v4/04.ppm
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 2 w1
+run 330
+tap 1
+run 90
+screenshot shots/v4/05.ppm
+tap 1
+run 90
+screenshot shots/v4/06.ppm
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 2 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 2 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+poke demo 2 w1
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+waituntil pdone == 1 14000 w1
+poke res 2 w1
+run 330
+tap 1
+run 90
+tap 1
+run 90
+tap 1
+run 100
+screenshot shots/v4/07.ppm
+tap 1
+run 90
+screenshot shots/v4/08.ppm
+tap 1
+run 90
+screenshot shots/v4/09.ppm
+tap 1
+run 100
+screenshot shots/v4/10.ppm
+poke gst 0 w1
+tap 1
+run 30
+poke pdone 0 w1
+waituntil gst == 1 900 w1
+print nopp w1
+run 420
+screenshot shots/v4/11.ppm
+waituntil pdone == 1 14000 w1
+poke res 1 w1
+run 330
+screenshot shots/v4/12.ppm
+print sv+4 w1
+print sv+9 w1
+expect sv+212 >= 0 w1
+tap 1
+run 100
+screenshot shots/v4/13.ppm
+tap 1
+run 90
+tap right
+run 20
+tap right
+run 30
+screenshot shots/v4/14.ppm
+expectpace 0
+spmin
+dumpstate /tmp/d.bin
